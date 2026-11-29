@@ -1,5 +1,5 @@
 class Solution {
-
+// stating
     public int climbStairs(int n, int[] costs) {
         int a = 0,
             b = 0,
