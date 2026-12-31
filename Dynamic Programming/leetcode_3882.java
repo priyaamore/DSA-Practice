@@ -3,7 +3,6 @@ class Solution {
     public int minCost(int[][] grid) {
         int m = grid.length;
         int n = grid[0].length;
-
         boolean[][] dp = new boolean[n][1024];
         boolean[] next = new boolean[1024];
 
